@@ -1,0 +1,30 @@
+# secrets — never commit
+secrets/
+*.key
+*.pem
+.env
+!.env.example
+
+# local state
+data/
+*.db
+*.sqlite*
+
+# models
+*.gguf
+*.safetensors
+
+# build artifacts
+build/
+__pycache__/
+*.pyc
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# machine-specific notes (keep private)
+VERSIONS.md
+*-private.md
